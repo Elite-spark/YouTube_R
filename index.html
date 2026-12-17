@@ -44,24 +44,20 @@
             <section id="home" class="view-section active">
                 <div class="bento-grid-container home-bento-grid">
                     <div class="bento-card sanctuary-card home-hero-card">
-                        <div class="home-avatar-panel" aria-label="INF home avatar">
-                            <div class="home-avatar-orbit home-orbit-outer"></div>
-                            <div class="home-avatar-orbit home-orbit-inner"></div>
-                            <div class="home-avatar-ticks"></div>
-                            <div class="home-avatar-halo"></div>
-                            <svg class="home-infinity-art" viewBox="0 0 520 270" role="img" aria-label="INF infinity avatar">
-                                <defs>
-                                    <linearGradient id="homeGoldStroke" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0" stop-color="var(--avatar-light)"/><stop offset=".24" stop-color="var(--accent)"/><stop offset=".48" stop-color="var(--avatar-light)"/><stop offset=".72" stop-color="var(--avatar-dark)"/><stop offset="1" stop-color="var(--accent)"/>
-                                    </linearGradient>
-                                    <filter id="homeAvatarGlow" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-                                </defs>
-                                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z" fill="none" stroke="var(--avatar-dark)" stroke-width="29" opacity=".25" transform="translate(0 12)"/>
-                                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z" fill="none" stroke="url(#homeGoldStroke)" stroke-width="17" stroke-linecap="round" filter="url(#homeAvatarGlow)"/>
-                                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z" fill="none" stroke="var(--avatar-light)" stroke-width="3.2" stroke-linecap="round" opacity=".9"/>
-                                <g fill="#f8dc8c"><circle cx="82" cy="116" r="3.2"/><circle cx="112" cy="76" r="2.2"/><circle cx="175" cy="53" r="2.5"/><circle cx="244" cy="111" r="2.2"/><circle cx="278" cy="158" r="2.8"/><circle cx="350" cy="215" r="2.2"/><circle cx="421" cy="185" r="2.7"/><circle cx="440" cy="145" r="2.4"/></g>
-                            </svg>
-                            <div class="home-avatar-caption">INFINITY · INF</div>
+                        <div class="home-signature-panel" aria-label="INF signature and compact clock">
+                            <div class="home-signature-brand">
+                                <!-- Replace this temporary wordmark with the official 2:1 logo image when supplied. -->
+                                <div class="home-signature-logo-slot" aria-label="INF logo placeholder">
+                                    <span class="home-signature-wordmark">INF</span>
+                                </div>
+                                <div class="home-signature-fullname">INFINITY NEW FRONTIERS</div>
+                                <div class="home-signature-tagline">A NEW HORIZON. WITHOUT LIMITS.</div>
+                            </div>
+                            <div class="home-signature-divider" aria-hidden="true"></div>
+                            <div class="home-signature-clock">
+                                <time class="home-signature-time" id="home-signature-time">00:00</time>
+                                <div class="home-signature-date" id="home-signature-date">THURSDAY · 17 DEC</div>
+                            </div>
                         </div>
                     </div>
                     <div class="bento-right-column home-right-column">
@@ -682,6 +678,7 @@
                     <span class="nav-icon"><i data-lucide="sparkles"></i></span>
                     <span class="nav-label">More</span>
                 </button>
+               
             </nav>
 
         </div>
