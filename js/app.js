@@ -317,6 +317,15 @@ document.addEventListener('DOMContentLoaded', () => {
         const miniDate = document.getElementById('mini-date');
         if (miniTime) miniTime.textContent = timeString;
         if (miniDate) miniDate.textContent = dateString;
+
+        const signatureTime = document.getElementById('home-signature-time');
+        const signatureDate = document.getElementById('home-signature-date');
+        if (signatureTime) signatureTime.textContent = `${formattedHours}:${minutes}`;
+        if (signatureDate) {
+            signatureDate.textContent = now.toLocaleDateString('en-US', {
+                weekday: 'long', day: '2-digit', month: 'short'
+            }).replace(',', ' ·').toUpperCase();
+        }
     }
 
     setInterval(updateClockAndDate, 1000);
