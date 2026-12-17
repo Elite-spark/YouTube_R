@@ -399,7 +399,7 @@ body[data-current-theme="arctic-silver"]{
 
 /* Stage 5 — Home hero, reusable INF avatar and compact Home Modes */
 .home-bento-grid{grid-template-columns:minmax(0,1.65fr) minmax(280px,.85fr);align-items:stretch;gap:18px}
-.home-hero-card{min-height:40px;height:80%;padding:1px;display:flex;align-items:stretch;justify-content:center;}
+.home-hero-card{min-height:40px;height:100%;padding:1px;display:flex;align-items:stretch;justify-content:center;}
 .home-actions-card{margin-top:18px;padding:22px;display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,2fr);gap:22px;align-items:center}
 .home-actions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
 .home-actions-grid>button{min-width:0;min-height:62px}
@@ -434,9 +434,9 @@ body[data-current-theme="arctic-silver"]{
 /* Home Quick Toggles: fixed card, independently scrollable shortcuts */
 .home-bento-grid .home-right-column .quick-toggles-card{
     box-sizing:border-box;
-    height:80%;
+    height:100%;
     min-height:10%;
-    max-height:80%;
+    max-height:100%;
     display:flex;
     flex-direction:column;
     overflow:hidden;
