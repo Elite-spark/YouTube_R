@@ -447,6 +447,7 @@ body[data-current-theme="arctic-silver"]{
 .home-bento-grid .home-right-column .quick-toggles-card .toggles-grid{
     flex:1 1 auto;
     min-height:0;
+    max-height:20vh;
     overflow-y:auto;
     overflow-x:hidden;
     align-content:start;
