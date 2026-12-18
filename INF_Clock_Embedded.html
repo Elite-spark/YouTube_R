@@ -157,7 +157,7 @@ window.addEventListener('message', (event) => {
       root.style.setProperty('--line', rgb);
     }
   }
-  const blurMap = {default:'25px',medium:'12px',clear:'0px'};
+  const blurMap = {default:'9px',medium:'6px',clear:'3px'};
   root.style.setProperty('--blur', blurMap[data.blur] || '25px');
   if (Number.isFinite(Number(data.glassOpacity))) {
     root.style.setProperty('--glass-alpha', String(Math.max(0,Math.min(50,Number(data.glassOpacity)))/100));
